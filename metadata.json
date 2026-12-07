@@ -1,0 +1,6 @@
+{
+  "name": "Bornomala Studio — Customizable Bangla Keyboard",
+  "description": "Advanced customizable Android Bangla keyboard designer, phonetic rule engine, theme studio, and Kotlin IME exporter.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": []
+}
